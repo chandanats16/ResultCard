@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body{
+    height:100vh;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main_container{
+    width:50%;
+    height:500px;
+    background-color: white;
+    display: flex;
+}
+
+#main_container > .left{
+    width:50%;
+    height:100%;
+    background-color: pink;
+    background-image: linear-gradient(to bottom right, #5e33ff, #6f55ff);
+    color:white;
+    text-align: center;
+    padding:35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.left > h1{
+    font-size:50px;
+    margin-top:30px;
+}
+
+.left > h2{
+    font-size:30px;
+    margin-bottom:30px;
+}
+
+.left > p{
+    font-size:20px;
+    opacity:0.9;
+    margin-bottom: 20px;
+}
+
+.left > .score{
+    width: 150px;
+    height:150px;
+    border: 1px solid black;
+    background-image: linear-gradient(45deg,blue);
+    margin-bottom: 25px;
+    border-radius: 50%;
+    border:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#main_container > .right{
+    width:50%;
+    height:100%;
+    padding:40px;
+  
+}
+
+.right > h2{
+    margin-bottom: 20px;
+    color:blueviolet;
+    text-align: center;
+}
+
+.reaction{
+    display: flex;
+    justify-content: space-between;
+    margin:10px 0;
+    padding:20px 30px;
+    border-radius: 10px;
+    background: pink;
+    color:black;
+}
+.memory{
+    display: flex;
+    justify-content: space-between;
+    margin:10px 0;
+    padding:20px 30px;
+    border-radius: 10px;
+    background: lightsalmon;
+    color:black;
+}
+.verbal{
+    display: flex;
+    justify-content: space-between;
+    margin:10px 0;
+    padding:20px 30px;
+    border-radius: 10px;
+    background: lightyellow;
+    color:black;
+}
+.visual{
+    display: flex;
+    justify-content: space-between;
+    margin:10px 0;
+    padding:20px 30px;
+    border-radius: 10px;
+    background: rgb(46, 196, 188);
+    color:black;
+}
+.btn{
+    margin-top:30px;
+    padding:20px;
+    width:100%;
+    border:none;
+    background-color:grey;
+    color:white;
+    border-radius: 40px;
+    font-weight: bold;
+}
+
+.btn:hover{
+    background-color: darkgreen;
+}
+
