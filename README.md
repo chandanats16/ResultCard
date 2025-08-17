@@ -10,10 +10,12 @@ ResultCard
 └── 📘 README.md → Documentation
 
 ⚙️ Tech Used
+
 HTML5 → Content & Layout  
 CSS3 → Styling, Flexbox, Media Queries  
 
 Key Features
+
 🎨 Gradient background with circular score display  
 📊 Category-wise summary blocks (Reaction, Memory, Verbal, Visual)  
 📱 Mobile-friendly responsive design  
